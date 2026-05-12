@@ -1,0 +1,16 @@
+{
+  "name": "maxitom-standalone",
+  "version": "1.0.0",
+  "description": "Maxitom Standalone Worker",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:init": "wrangler d1 execute maxitom_db --file=./schema.sql"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  },
+  "license": "SEE LICENSE IN LICENSE FILE"
+}

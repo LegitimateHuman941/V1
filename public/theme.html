@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Theme - Antigravity</title>
+    <meta name="description" content="Customize your Antigravity theme and display preferences.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/themes.css">
+    <link rel="stylesheet" href="/theme-page.css">
+</head>
+
+<body>
+    <div class="liquid-background"></div>
+    <div id="app">
+        <nav class="top-bar">
+            <div class="bar-inner">
+                <a href="/" class="wordmark">Antigravity</a>
+                <div class="bar-right">
+                    <a href="/" class="nav-link">Home</a>
+                    <a href="https://discord.gg/9xYyyYuKap" target="_blank" class="nav-link">Discord</a>
+                </div>
+            </div>
+        </nav>
+
+        <main class="theme-container">
+            <div class="theme-content">
+                <div class="theme-header">
+                    <h1>Customize Your Experience</h1>
+                    <p>Choose a theme and display preferences that match your style.</p>
+                </div>
+
+                <div class="theme-section">
+                    <h2>Color Themes</h2>
+                    <p class="theme-description">Select a color palette that suits your workflow.</p>
+                    
+                    <div class="theme-grid">
+                        <div class="theme-card glass-surface" data-theme="light-orange">
+                            <div class="theme-preview light-orange-preview"></div>
+                            <h3>Light Orange</h3>
+                            <p>Clean white surfaces with vibrant orange accents</p>
+                            <button class="theme-btn">Select</button>
+                        </div>
+
+                        <div class="theme-card glass-surface" data-theme="dark-orange">
+                            <div class="theme-preview dark-orange-preview"></div>
+                            <h3>Dark Orange</h3>
+                            <p>Deep dark surfaces with glowing orange highlights</p>
+                            <button class="theme-btn">Select</button>
+                        </div>
+
+                        <div class="theme-card glass-surface" data-theme="light-purple">
+                            <div class="theme-preview light-purple-preview"></div>
+                            <h3>Light Purple</h3>
+                            <p>Elegant white surfaces with rich purple accents</p>
+                            <button class="theme-btn">Select</button>
+                        </div>
+
+                        <div class="theme-card glass-surface" data-theme="dark-purple">
+                            <div class="theme-preview dark-purple-preview"></div>
+                            <h3>Dark Purple</h3>
+                            <p>Mysterious dark surfaces with luminous purple highlights</p>
+                            <button class="theme-btn">Select</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="theme-section">
+                    <h2>Display Settings</h2>
+                    <p class="theme-description">Fine-tune your visual experience.</p>
+                    
+                    <div class="display-settings">
+                        <div class="setting-item glass-surface">
+                            <div class="setting-info">
+                                <h3>Dark Mode</h3>
+                                <p>Use dark themes by default</p>
+                            </div>
+                            <label class="ios-toggle">
+                                <input type="checkbox" id="darkModeToggle">
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+
+                        <div class="setting-item glass-surface">
+                            <div class="setting-info">
+                                <h3>Levitation Effects</h3>
+                                <p>Enable hover animations and transitions</p>
+                            </div>
+                            <label class="ios-toggle">
+                                <input type="checkbox" id="animationsToggle" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+
+                        <div class="setting-item glass-surface">
+                            <div class="setting-info">
+                                <h3>Reduced Motion</h3>
+                                <p>Minimize animations for accessibility</p>
+                            </div>
+                            <label class="ios-toggle">
+                                <input type="checkbox" id="reducedMotionToggle">
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="theme-footer">
+                    <p>Your preferences are automatically saved to your browser.</p>
+                    <a href="/" class="btn-fill back-btn">Back to Home</a>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/theme-page.js"></script>
+</body>
+
+</html>
